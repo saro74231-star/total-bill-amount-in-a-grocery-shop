@@ -1,0 +1,49 @@
+ 
+
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    int qty[20];
+    float price[20], total = 0;
+
+    printf("Enter number of grocery items: ");
+    scanf("%d", &n);
+
+    for (i = 0; i < n; i++) {
+        printf("\nItem %d\n", i + 1);
+
+        printf("Enter price: ");
+        scanf("%f", &price[i]);
+
+        printf("Enter quantity: ");
+        scanf("%d", &qty[i]);
+    }
+
+    for (i = 0; i < n; i++) {
+        total += price[i] * qty[i];
+    }
+
+    printf("\n-----------------------------\n");
+    printf("Total Bill Amount = %.2f\n", total);
+    printf("-----------------------------\n");
+
+    return 0;
+}
+Output:
+Enter number of grocery items: 3
+
+Item 1
+Enter price: 50
+Enter quantity: 300
+
+Item 2
+Enter price: 70
+Enter quantity: 900
+
+Item 3
+Enter price: 45
+Enter quantity: 250
+
+-----------------------------
+Total Bill Amount = 89250.00
